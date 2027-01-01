@@ -1,0 +1,9 @@
+project_id = "malimo"
+
+[functions.send-sms-hook]
+enabled = true
+verify_jwt = false
+
+[functions.account-lifecycle]
+enabled = true
+verify_jwt = false
